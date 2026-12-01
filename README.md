@@ -5,8 +5,8 @@
 Aspiring penetration tester documenting my hands-on learning.
 
 ## Profiles
-- TryHackMe: <your link>
-- Hack The Box: <your link>
+- TryHackMe: https://tryhackme.com/p/nikhil0113
+- Hack The Box: https://profile.hackthebox.com/profile/019e3f7f-1623-72d5-bb20-3714c82968fe?utm_medium=copy_url
 - HackerOne: https://hackerone.com/nikhil0113
 - PortSwigger Academy: <your link or username>
 
